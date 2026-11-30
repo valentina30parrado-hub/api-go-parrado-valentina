@@ -1,3 +1,3 @@
-module lab1_empleado
+module api-recursos
 
 go 1.27.1
