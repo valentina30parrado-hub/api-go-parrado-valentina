@@ -125,7 +125,7 @@ func manejarDelete(w http.ResponseWriter, r *http.Request) {
 }
 
 func main() {
-	http.HandleFunc("/recursos/", func(w http.ResponseWriter, r *http.Request) {
+	http.HandleFunc("/recursos", func(w http.ResponseWriter, r *http.Request) {
 		switch r.Method {
 		case http.MethodGet:
 			manejarGet(w, r)
